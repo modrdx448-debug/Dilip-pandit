@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RDX MOD - Official Links</title>
+  <style>
+    /* 🌈 Animated Gradient Background */
+    body {
+      margin: 0;
+      height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(-45deg, #ff6b6b, #f7d794, #1e90ff, #32ff7e);
+      background-size: 400% 400%;
+      animation: gradientBG 10s ease infinite;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* 📦 Main Box */
+    .social-box {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(255,255,255,0.3);
+      padding: 35px 25px;
+      text-align: center;
+      width: 340px;
+      color: white;
+      position: relative;
+    }
+
+    /* 👑 Title */
+    .social-box h1 {
+      font-size: 28px;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+      color: #fff;
+      text-shadow: 0 0 15px #00e5ff;
+    }
+
+    /* 👤 Owner */
+    .owner {
+      color: #e0e0e0;
+      font-size: 15px;
+      margin-bottom: 20px;
+      font-style: italic;
+      text-shadow: 0 0 8px #fff;
+    }
+
+    /* 🕒 Date/Time Display */
+    .datetime {
+      color: #fff;
+      font-size: 16px;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #00e5ff;
+      font-weight: 600;
+    }
+
+    .social-box p {
+      color: #f8f8f8;
+      font-size: 15px;
+      margin-bottom: 25px;
+      text-shadow: 0 0 10px #000;
+    }
+
+    /* 🔘 Button Styles */
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      margin: 10px 0;
+      padding: 12px;
+      border: none;
+      border-radius: 30px;
+      color: white;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 0 15px rgba(255,255,255,0.3);
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(255,255,255,0.6);
+    }
+
+    /* 🎨 Button Colors */
+    .youtube {
+      background: linear-gradient(45deg, #ff0000, #ff6b6b);
+      box-shadow: 0 0 15px rgba(255,0,0,0.7);
+    }
+    .telegram {
+      background: linear-gradient(45deg, #0088cc, #00bfff);
+      box-shadow: 0 0 15px rgba(0,136,204,0.7);
+    }
+    .instagram {
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+      box-shadow: 0 0 15px rgba(204,35,102,0.8);
+    }
+
+    /* 📺 Icons */
+    .icon {
+      width: 25px;
+      height: 25px;
+      filter: drop-shadow(0 0 5px rgba(255,255,255,0.7));
+    }
+  </style>
+</head>
+<body>
+
+  <div class="social-box">
+    <h1>RDX MOD</h1>
+    <div class="owner">Owner: Dilip Pandit</div>
+
+    <!-- 🕒 Date & Time -->
+    <div class="datetime" id="datetime">Loading time...</div>
+
+    <p>Stay connected with all our official channels 🔥</p>
+
+    <!-- YouTube -->
+    <button class="btn youtube" onclick="window.open('https://www.youtube.com/@THE_KING_CHEAT', '_blank')">
+      <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" class="icon" alt=""> SUBSCRIBE ON YOUTUBE
+    </button>
+
+    <!-- Telegram Main -->
+    <button class="btn telegram" onclick="window.open('https://t.me/+wuV1JQqEYXIzYTFl', '_blank')">
+      <img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" class="icon" alt=""> JOIN MAIN CHANNEL
+    </button>
+
+    <!-- Telegram Backup 1 -->
+    <button class="btn telegram" onclick="window.open('https://t.me/+8-RjxFkN2eRmYjk1', '_blank')">
+      <img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" class="icon" alt=""> JOIN BACKUP CHANNEL 1
+    </button>
+
+    <!-- Telegram Backup 2 -->
+    <button class="btn telegram" onclick="window.open('https://t.me/+hblYaw2b-ZxjNWNl', '_blank')">
+      <img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" class="icon" alt=""> JOIN BACKUP CHANNEL 2
+    </button>
+
+    <!-- Instagram -->
+    <button class="btn instagram" onclick="window.open('https://www.instagram.com/dilipchaubey.dilip.96?igsh=dGlzb256Mm1lNDVt', '_blank')">
+      <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" class="icon" alt=""> FOLLOW ON INSTAGRAM
+    </button>
+  </div>
+
+  <script>
+    // ⏰ Live Date & Time
+    function updateDateTime() {
+      const now = new Date();
+      const date = now.toLocaleDateString('en-IN', { weekday: 'short', day: '2-digit', month: 'short', year: 'numeric' });
+      const time = now.toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+      document.getElementById('datetime').textContent = `${date} | ${time}`;
+    }
+    setInterval(updateDateTime, 1000);
+    updateDateTime();
+  </script>
+
+</body>
+</html>
